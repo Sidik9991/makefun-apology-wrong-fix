@@ -104,7 +104,15 @@ const challengers: Candidate[] = [
 function pick(list: Candidate[]): Candidate {
   let best = list[0];
   for (const c of list.slice(1)) {
-    if (total(c.scores) > total(best.scores)) best = c;
+    // Strictly higher total displaces the leader; on an exact tie the
+    // shorter line wins, mirroring the competition's own tie-break
+    // (smaller text places first), so a tie never keeps a longer line.
+    if (
+      total(c.scores) > total(best.scores) ||
+      (total(c.scores) === total(best.scores) && c.text.length < best.text.length)
+    ) {
+      best = c;
+    }
   }
   return best;
 }
