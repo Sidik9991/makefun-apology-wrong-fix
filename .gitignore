@@ -1,0 +1,7 @@
+.tmp/
+kit/
+kit.zip
+makefun-keypair.json
+transcripts.tar.gz
+muse-usage.jsonl
+node_modules/
