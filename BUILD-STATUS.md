@@ -65,4 +65,15 @@ Changes made because of UJI:
 
 ## Submission
 
-- (filled after submit)
+- Check: PASS, rc=0 — "ok: every check run here passes" (2026-12-03 23:33 WIB),
+  incl. thinking_revised (main.ts final content from 2 messages) after the
+  tie-break edit. Commit checked: 76152f5cf9edc83747c15baa5fa9b958259dce56.
+- Bundle: transcripts.tar.gz sha256 189bf6bcd81e72569f6cf499edc747c0f5897833efd4171611763abe48406553
+  (3 sessions: this build 15c02f80, parent dc3daeb4, kit-prep e3ed25ec).
+- NOT YET SUBMITTED — handoff: this is a subagent build, so its own usage
+  rows are written only once this run completes (kit rule). The top-level
+  agent must re-run the muse.db SELECT for agent_ids 15c02f80-dab0-4f0e-8c1e-7fb0a6b549f5,
+  dc3daeb4-a21d-49c9-a3bf-8590c3f144bf, e3ed25ec-6f6a-4447-b927-930f017c9297,
+  append the rows to muse-usage.jsonl, re-bundle with the same flags, re-check,
+  then submit once and record the submission id + claim code here.
+- Submission id / claim code / stage: (filled by the submitting run)
